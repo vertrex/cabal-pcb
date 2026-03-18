@@ -4338,4 +4338,46 @@
 			)
 		)
 	)
+	(sheet
+		(at 266.7 168.91)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "efd1364d-a1cb-4e51-bb20-adb9cd1318bf")
+		(property "Sheetname" "clut"
+			(at 266.7 168.1984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "clut.kicad_sch"
+			(at 266.7 173.3046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cabal"
+				(path "/41ec17d8-0465-46a3-a823-d16eb133ef44/ae8d0c35-1a9e-4db0-8c09-6088250690b2"
+					(page "9")
+				)
+			)
+		)
+	)
 )

@@ -7,7 +7,7 @@
    width="2614"
    height="2285"
    viewBox="0 0 2614 2285"
-   sodipodi:docname="face_main.svg"
+   sodipodi:docname="block_main.svg"
    inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -38,9 +38,9 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="0.71231829"
-     inkscape:cx="1533.7245"
-     inkscape:cy="807.92535"
+     inkscape:zoom="0.50368509"
+     inkscape:cx="1204.1254"
+     inkscape:cy="1124.7107"
      inkscape:window-width="2556"
      inkscape:window-height="1390"
      inkscape:window-x="0"
@@ -84,12 +84,12 @@
          style="stroke-width:1.77539"
          id="tspan7" /></text>
     <rect
-       style="fill:#d40000;fill-opacity:0.229748;stroke:#000000;stroke-width:1.95;stroke-opacity:1"
+       style="fill:#d40000;fill-opacity:0.229748;stroke:#000000;stroke-width:1.87962;stroke-opacity:1"
        id="rect7"
-       width="277.95145"
-       height="222.36116"
-       x="1616.0891"
-       y="631.34686" />
+       width="258.16815"
+       height="222.43153"
+       x="1616.054"
+       y="631.31165" />
     <text
        xml:space="preserve"
        style="font-size:74.6667px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';white-space:pre;inline-size:272.853;display:inline;fill:#00aad4"
@@ -99,15 +99,15 @@
        transform="translate(-71.473229,-27.795144)"><tspan
          x="1711.3868"
          y="744.51282"
-         id="tspan2"><tspan
+         id="tspan8"><tspan
            style="font-size:42.6667px;font-family:Sans;-inkscape-font-specification:'Sans, Normal'"
-           id="tspan1">TEXT RAM
+           id="tspan5">TEXT RAM
 </tspan></tspan><tspan
          x="1711.3868"
          y="837.84619"
-         id="tspan4"><tspan
+         id="tspan18"><tspan
            style="font-size:42.6667px;font-family:Sans;-inkscape-font-specification:'Sans, Normal'"
-           id="tspan3">2k*8*23</tspan></tspan></text>
+           id="tspan12">2k*8*23</tspan></tspan></text>
     <rect
        style="fill:#0000ff;fill-opacity:0.229748;stroke:#000000;stroke-width:1.95;stroke-opacity:1"
        id="rect8"
