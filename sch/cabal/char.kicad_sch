@@ -5905,6 +5905,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 308.61 17.78)
+		(end 406.4 245.11)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 434fd1d2-7312-4b29-b564-89b888463887)
+	)
 	(junction
 		(at 115.57 212.09)
 		(diameter 0)
@@ -10320,6 +10332,16 @@
 			(type default)
 		)
 		(uuid "fe8e28a3-467c-4306-b4df-4f4c46c7aaf7")
+	)
+	(label "BK + CHAR MUX ? == SG0140 absel ? go to clut ?"
+		(at 345.44 21.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "defe02c4-90a6-4ff2-9ab0-b825e2eb8bee")
 	)
 	(label "see page osc"
 		(at 231.14 172.72 0)
