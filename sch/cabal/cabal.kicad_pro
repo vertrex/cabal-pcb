@@ -433,17 +433,30 @@
     "top_level_sheets": [
       {
         "filename": "cabal.kicad_sch",
-        "name": "cabal",
+        "name": "cpublk",
         "uuid": "41ec17d8-0465-46a3-a823-d16eb133ef44"
+      },
+      {
+        "filename": "mainold.kicad_sch",
+        "name": "charold",
+        "uuid": "782f9b2a-f256-417c-a157-a6f3fdbbb873"
       }
     ],
-    "used_designators": "H5,K4,U12,U16-17",
+    "used_designators": "F3,UA3A_1,U1-4,U12-14,U16-17,E11-12,H5,H9,B1-3,B11-12,K4,J4,J11,UA1,Y1,#PWR16-20,P10-11,74F44N1,82S1,A1-3,R053_A1",
     "variants": []
   },
   "sheets": [
     [
       "41ec17d8-0465-46a3-a823-d16eb133ef44",
-      "cabal"
+      "cpublk"
+    ],
+    [
+      "b2e1174a-e969-415c-aa7e-ce348be10b50",
+      "background"
+    ],
+    [
+      "782f9b2a-f256-417c-a157-a6f3fdbbb873",
+      "charold"
     ],
     [
       "ae8d0c35-1a9e-4db0-8c09-6088250690b2",
@@ -462,12 +475,12 @@
       "cpuold"
     ],
     [
-      "98900eed-4759-4434-8661-961304b636fe",
-      "bkold"
-    ],
-    [
       "ed777d56-5118-4d49-8aa1-c69f99abf5a1",
       "colmixold"
+    ],
+    [
+      "98900eed-4759-4434-8661-961304b636fe",
+      "bkold"
     ]
   ],
   "text_variables": {},
