@@ -2876,6 +2876,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 52.07) (xy 220.98 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9acdf046-fa63-4fdf-ba01-d3a9fa45038c")
+	)
+	(wire
+		(pts
 			(xy 76.2 123.19) (xy 76.2 92.71)
 		)
 		(stroke
@@ -3053,6 +3063,16 @@
 			(type default)
 		)
 		(uuid "cb7583d6-123e-4c47-9b3c-b4797a8e79ae")
+	)
+	(wire
+		(pts
+			(xy 215.9 80.01) (xy 220.98 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d920f612-1d87-465d-b01f-e05d567794cb")
 	)
 	(wire
 		(pts
@@ -3399,6 +3419,30 @@
 		(uuid "414c2206-b525-4f2a-ab27-6c20bd51c070")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 205.0529 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "torama8"
+		(shape input)
+		(at 215.9 80.01 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4305f4f5-2a46-42aa-8697-f97858249370")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 205.0531 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

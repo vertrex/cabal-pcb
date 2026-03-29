@@ -442,7 +442,7 @@
         "uuid": "782f9b2a-f256-417c-a157-a6f3fdbbb873"
       }
     ],
-    "used_designators": "F3,UA3A_1,U1-4,U12-14,U16-17,E11-12,H5,H9,B1-3,B11-12,K4,J4,J11,UA1,Y1,#PWR16-20,P10-11,74F44N1,82S1,A1-3,R053_A1",
+    "used_designators": "R9,F3,UA3A_1,U1-4,U12-14,U16-17,E11-12,E790,H5,H9,B1-3,B11-12,K4,J4,J11,CD790,UA1,Y1,#PWR16-21,P10-11,74F44N1,82S1,A1-3,R053_A1",
     "variants": []
   },
   "sheets": [
