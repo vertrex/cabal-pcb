@@ -5551,6 +5551,12 @@
 		(uuid "01a40ec6-72d6-4814-a5d4-69c5961b3262")
 	)
 	(junction
+		(at 387.35 196.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "02f23efb-3fb1-4a94-a5ef-dca48bcc92fb")
+	)
+	(junction
 		(at 236.22 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5717,6 +5723,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7f4c366d-f570-4c4d-9115-ad8b10db8cd6")
+	)
+	(junction
+		(at 386.08 212.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f7cfae0-9b5a-4443-81cc-5931afdfa892")
 	)
 	(junction
 		(at 237.49 222.25)
@@ -6339,6 +6351,16 @@
 			(type default)
 		)
 		(uuid "155d1ebd-6401-45dc-baa0-355226c05f54")
+	)
+	(wire
+		(pts
+			(xy 347.98 110.49) (xy 356.87 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1576e70d-2b38-4c46-a5f7-798a5be5e628")
 	)
 	(wire
 		(pts
@@ -7392,6 +7414,16 @@
 	)
 	(wire
 		(pts
+			(xy 347.98 107.95) (xy 356.87 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "567ffe55-cf08-46f0-87b1-f938fd82784d")
+	)
+	(wire
+		(pts
 			(xy 271.78 83.82) (xy 271.78 156.21)
 		)
 		(stroke
@@ -7442,6 +7474,16 @@
 	)
 	(wire
 		(pts
+			(xy 386.08 212.09) (xy 388.62 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cd88c3f-8a84-4141-b2bb-30d9481247d0")
+	)
+	(wire
+		(pts
 			(xy 198.12 217.17) (xy 186.69 217.17)
 		)
 		(stroke
@@ -7489,6 +7531,16 @@
 			(type default)
 		)
 		(uuid "5e51099f-580a-4820-8137-22fa697d60b6")
+	)
+	(wire
+		(pts
+			(xy 387.35 196.85) (xy 389.89 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eb79751-afec-4262-9f94-2ccdb7f373d2")
 	)
 	(wire
 		(pts
@@ -7672,7 +7724,7 @@
 	)
 	(wire
 		(pts
-			(xy 387.35 204.47) (xy 387.35 127)
+			(xy 387.35 204.47) (xy 387.35 196.85)
 		)
 		(stroke
 			(width 0)
@@ -7922,6 +7974,16 @@
 	)
 	(wire
 		(pts
+			(xy 386.08 212.09) (xy 386.08 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "794f7d5d-c07a-49a4-9af2-861826899cc1")
+	)
+	(wire
+		(pts
 			(xy 391.16 149.86) (xy 412.75 149.86)
 		)
 		(stroke
@@ -8129,6 +8191,16 @@
 			(type default)
 		)
 		(uuid "869b338d-2b91-4596-bd21-c7d5a812708b")
+	)
+	(wire
+		(pts
+			(xy 387.35 196.85) (xy 387.35 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "887570fb-cf9e-4241-ad0c-c3bac72a6be4")
 	)
 	(wire
 		(pts
@@ -8982,6 +9054,16 @@
 	)
 	(wire
 		(pts
+			(xy 347.98 102.87) (xy 356.87 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2bb2d93-47cb-4c8e-a0e3-f5d392b548fa")
+	)
+	(wire
+		(pts
 			(xy 411.48 162.56) (xy 411.48 217.17)
 		)
 		(stroke
@@ -9322,7 +9404,7 @@
 	)
 	(wire
 		(pts
-			(xy 386.08 129.54) (xy 386.08 222.25)
+			(xy 386.08 129.54) (xy 386.08 212.09)
 		)
 		(stroke
 			(width 0)
@@ -9469,6 +9551,16 @@
 			(type default)
 		)
 		(uuid "e876ce70-b9a5-4fdc-ae54-2d6c8b5ed1c7")
+	)
+	(wire
+		(pts
+			(xy 347.98 105.41) (xy 356.87 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8f3f8ee-b948-46e5-82a5-d650a47280db")
 	)
 	(wire
 		(pts
@@ -9924,6 +10016,30 @@
 			)
 		)
 	)
+	(global_label "BK_PIC<3>"
+		(shape input)
+		(at 356.87 107.95 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "04faeb0c-168f-4597-a705-82fb80013837")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 370.8619 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "bk_A2"
 		(shape input)
 		(at 228.6 88.9 0)
@@ -9969,6 +10085,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "BK_PIC<2>"
+		(shape input)
+		(at 356.87 105.41 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1f5b5448-91ce-43e5-ac45-ae191f964641")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 370.8619 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -10092,6 +10232,30 @@
 			)
 		)
 	)
+	(global_label "CHAR_PIC_0<1>"
+		(shape input)
+		(at 388.62 212.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4c9a7419-9f3a-46a8-8fac-37f97bca75fb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 407.2081 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "EXH<64>"
 		(shape input)
 		(at 130.81 236.22 180)
@@ -10140,6 +10304,30 @@
 			)
 		)
 	)
+	(global_label "BK_PIC<4>"
+		(shape input)
+		(at 356.87 110.49 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "58f204bb-3009-4b2d-bcd5-0aad9d6880f6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 370.8619 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "EXH<32>"
 		(shape input)
 		(at 130.81 201.93 180)
@@ -10161,6 +10349,54 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "BK_PIC<1>"
+		(shape input)
+		(at 356.87 102.87 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "700a68d5-f18a-44ac-af74-2fe875c26532")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 370.8619 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CHAR_PIC_0<0>"
+		(shape input)
+		(at 389.89 196.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7ce55412-33b2-4a51-9a99-74e2af301cce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 408.4781 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
