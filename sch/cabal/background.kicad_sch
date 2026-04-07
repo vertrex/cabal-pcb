@@ -7494,6 +7494,36 @@
 		)
 		(uuid "fbc344c9-7507-4077-a9cf-80780ae318c4")
 	)
+	(label "BK RAM"
+		(at 149.86 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "01fa2b5a-360d-45ce-9f08-053b7d6a1749")
+	)
+	(label "BK ROM"
+		(at 314.96 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1423b43f-acde-4680-9a31-627cbb02f740")
+	)
+	(label "BK RAM"
+		(at 149.86 189.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c57aa0f6-601c-4850-8ff3-a68baf511007")
+	)
 	(global_label "EXH<128>"
 		(shape input)
 		(at 62.23 157.48 180)

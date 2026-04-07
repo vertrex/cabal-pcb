@@ -5702,46 +5702,46 @@
 			)
 		)
 		(pin "14"
-			(uuid "7c795479-aa34-4d02-89d9-b6734fcb6dfa")
+			(uuid "7c795479-aa34-4d02-89d9-b6734fcb6dfb")
 		)
 		(pin "7"
-			(uuid "a0fa72f0-3107-40f8-86e5-5c881edb62ae")
+			(uuid "a0fa72f0-3107-40f8-86e5-5c881edb62af")
 		)
 		(pin "12"
-			(uuid "04669d60-f044-49ce-8d09-15f31941d6ac")
+			(uuid "04669d60-f044-49ce-8d09-15f31941d6ad")
 		)
 		(pin "11"
-			(uuid "12427849-896f-4bce-925a-47612b66415c")
+			(uuid "12427849-896f-4bce-925a-47612b66415d")
 		)
 		(pin "9"
-			(uuid "4ebdd0bf-80c2-4a0b-a9a2-33263c70c431")
+			(uuid "4ebdd0bf-80c2-4a0b-a9a2-33263c70c432")
 		)
 		(pin "8"
-			(uuid "5d7edddd-c3a2-40f8-bfcf-d4a0806e4b7d")
+			(uuid "5d7edddd-c3a2-40f8-bfcf-d4a0806e4b7e")
 		)
 		(pin "4"
-			(uuid "08d73166-667b-4605-b9f4-e3b82718edfd")
+			(uuid "08d73166-667b-4605-b9f4-e3b82718edfe")
 		)
 		(pin "3"
-			(uuid "620f3a66-5098-4bd6-8576-cc7c50711007")
+			(uuid "620f3a66-5098-4bd6-8576-cc7c50711008")
 		)
 		(pin "13"
-			(uuid "9171dcd3-fdd2-49f8-98e7-80b7a066bcbc")
+			(uuid "9171dcd3-fdd2-49f8-98e7-80b7a066bcbd")
 		)
 		(pin "6"
-			(uuid "490e0efe-6fc1-4b33-a160-62c564c07b5d")
+			(uuid "490e0efe-6fc1-4b33-a160-62c564c07b5e")
 		)
 		(pin "5"
-			(uuid "b1f936c6-7a5c-401e-a627-f6cb30cba5d4")
+			(uuid "b1f936c6-7a5c-401e-a627-f6cb30cba5d5")
 		)
 		(pin "1"
-			(uuid "5bc0c731-b804-44c8-aef4-34e110f7a5d0")
+			(uuid "5bc0c731-b804-44c8-aef4-34e110f7a5d1")
 		)
 		(pin "2"
-			(uuid "910bda04-e0a9-4438-9ba9-aa7c46b3dafb")
+			(uuid "910bda04-e0a9-4438-9ba9-aa7c46b3dafc")
 		)
 		(pin "10"
-			(uuid "d4f430dc-5957-46da-903e-dd83bc5eaf01")
+			(uuid "d4f430dc-5957-46da-903e-dd83bc5eaf02")
 		)
 		(instances
 			(project "cabal"
@@ -6048,51 +6048,6 @@
 			(project "toki"
 				(path "/14f0d4b4-5b1f-4069-8819-6155159e526c"
 					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 368.3 244.475)
-		(size 16.51 6.985)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "aa2ada21-598c-4340-89a7-2b5a5fdb6d25")
-		(property "Sheetname" "cpuold"
-			(at 368.3 243.7634 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "../../../toki-pcb/sch/cpu.kicad_sch"
-			(at 381.508 239.014 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "toki"
-				(path "/14f0d4b4-5b1f-4069-8819-6155159e526c"
-					(page "5")
 				)
 			)
 		)

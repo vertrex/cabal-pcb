@@ -442,7 +442,7 @@
         "uuid": "782f9b2a-f256-417c-a157-a6f3fdbbb873"
       }
     ],
-    "used_designators": "Y2,#PWR22-26,H9,T11,U16-17,V5,V9-10,J1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
@@ -477,10 +477,6 @@
     [
       "efd1364d-a1cb-4e51-bb20-adb9cd1318bf",
       "clut"
-    ],
-    [
-      "aa2ada21-598c-4340-89a7-2b5a5fdb6d25",
-      "cpuold"
     ],
     [
       "ed777d56-5118-4d49-8aa1-c69f99abf5a1",
