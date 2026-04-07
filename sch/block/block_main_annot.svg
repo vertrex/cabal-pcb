@@ -70,7 +70,7 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="0.50368509"
      inkscape:cx="1205.1181"
-     inkscape:cy="1362.9548"
+     inkscape:cy="1124.7107"
      inkscape:window-width="2556"
      inkscape:window-height="1390"
      inkscape:window-x="0"
@@ -1141,25 +1141,27 @@
          id="tspan84" /></text>
     <text
        xml:space="preserve"
-       style="font-size:40px;line-height:1.25;font-family:sans-serif;fill:#ececec"
-       x="1181.2937"
-       y="1520.7915"
+       style="font-size:40px;line-height:0.95;font-family:sans-serif;fill:#ececec"
+       x="1167.3961"
+       y="1514.8354"
        id="text82"><tspan
          sodipodi:role="line"
          id="tspan82"
-         x="1181.2937"
-         y="1520.7915">INT_T/HBLB</tspan><tspan
+         x="1167.3961"
+         y="1514.8354"
+         style="line-height:0.95">INT_T/HBLB</tspan><tspan
          sodipodi:role="line"
-         x="1181.2937"
-         y="1570.7915"
-         id="tspan83">MIX</tspan></text>
+         x="1167.3961"
+         y="1552.8354"
+         id="tspan83"
+         style="line-height:0.95">MIX</tspan></text>
     <rect
-       style="fill:#00ff00;fill-opacity:0.256337;stroke:#4d45c1;stroke-width:5;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#00ff00;fill-opacity:0.256337;stroke:#4d45c1;stroke-width:4.39071;stroke-dasharray:none;stroke-opacity:1"
        id="rect84"
-       width="244.2002"
-       height="109.19521"
-       x="1157.4692"
-       y="1475.1281" />
+       width="244.80948"
+       height="83.99472"
+       x="1161.1353"
+       y="1478.7942" />
     <rect
        style="fill:#00ff00;fill-opacity:0.256337;stroke:#4d45c1;stroke-width:5;stroke-dasharray:none;stroke-opacity:1"
        id="rect85"
