@@ -3334,6 +3334,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "PROM 5"
+		(exclude_from_sim no)
+		(at 127.254 164.084 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "62aa5bc5-bcd7-49b3-a362-887ab06bedd9")
+	)
 	(junction
 		(at 109.22 111.76)
 		(diameter 0)
@@ -3353,12 +3363,6 @@
 		(uuid "360efab4-1a43-4515-bb0f-cc9fa20a3e2e")
 	)
 	(junction
-		(at 146.05 172.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4b3403a1-f360-4302-a131-ecd4914d1f6a")
-	)
-	(junction
 		(at 107.95 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3375,6 +3379,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "824fd560-46a7-40ec-84d2-e80613876ab5")
+	)
+	(junction
+		(at 157.48 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8af13987-2d5f-4d42-adc9-d4ca522506b5")
 	)
 	(junction
 		(at 106.68 116.84)
@@ -3561,6 +3571,16 @@
 			(type default)
 		)
 		(uuid "22c48bd0-ea6b-45eb-bd9e-c92353351089")
+	)
+	(wire
+		(pts
+			(xy 157.48 172.72) (xy 182.88 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "287d630d-6c16-4c00-a094-1a657db7ad2e")
 	)
 	(wire
 		(pts
@@ -3784,16 +3804,6 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 201.93) (xy 179.07 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58603678-6c74-4533-b32d-e2150d4296b6")
-	)
-	(wire
-		(pts
 			(xy 250.19 41.91) (xy 255.27 41.91)
 		)
 		(stroke
@@ -3881,16 +3891,6 @@
 			(type default)
 		)
 		(uuid "6d559ddc-0a58-4650-90fc-3a8584887cb9")
-	)
-	(wire
-		(pts
-			(xy 184.15 201.93) (xy 179.07 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6dc68b7c-d843-4502-b26f-86251a8f22b4")
 	)
 	(wire
 		(pts
@@ -4044,7 +4044,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 172.72) (xy 146.05 201.93)
+			(xy 157.48 172.72) (xy 157.48 209.55)
 		)
 		(stroke
 			(width 0)
@@ -4144,7 +4144,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 172.72) (xy 146.05 172.72)
+			(xy 96.52 172.72) (xy 157.48 172.72)
 		)
 		(stroke
 			(width 0)
@@ -4164,7 +4164,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 201.93) (xy 148.59 201.93)
+			(xy 157.48 209.55) (xy 181.61 209.55)
 		)
 		(stroke
 			(width 0)
@@ -4371,16 +4371,6 @@
 			(type default)
 		)
 		(uuid "d920f612-1d87-465d-b01f-e05d567794cb")
-	)
-	(wire
-		(pts
-			(xy 179.07 172.72) (xy 146.05 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9c5a7b1-aadc-4455-91ee-92a2b53c367a")
 	)
 	(wire
 		(pts
@@ -5874,7 +5864,7 @@
 	)
 	(symbol
 		(lib_id "jt74:74LS174")
-		(at 161.29 194.31 0)
+		(at 194.31 201.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5885,7 +5875,7 @@
 		(fields_autoplaced yes)
 		(uuid "06d6e56d-e228-4081-b748-fdfef517b167")
 		(property "Reference" "U8"
-			(at 161.29 176.53 0)
+			(at 194.31 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5895,7 +5885,7 @@
 			)
 		)
 		(property "Value" "74LS174"
-			(at 161.29 179.07 0)
+			(at 194.31 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5905,7 +5895,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 161.29 194.31 0)
+			(at 194.31 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5916,7 +5906,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS174"
-			(at 162.56 213.36 0)
+			(at 195.58 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5927,7 +5917,7 @@
 			)
 		)
 		(property "Description" "Hex D-type Flip-Flop, reset"
-			(at 161.29 194.31 0)
+			(at 194.31 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6734,7 +6724,7 @@
 	)
 	(symbol
 		(lib_id "jt74:74LS174")
-		(at 196.85 194.31 0)
+		(at 195.58 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6745,7 +6735,7 @@
 		(fields_autoplaced yes)
 		(uuid "b2eec506-fb3c-410c-81a0-035ef71ed69b")
 		(property "Reference" "S8"
-			(at 196.85 176.53 0)
+			(at 195.58 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6755,7 +6745,7 @@
 			)
 		)
 		(property "Value" "74LS174"
-			(at 196.85 179.07 0)
+			(at 195.58 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6765,7 +6755,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.85 194.31 0)
+			(at 195.58 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6776,7 +6766,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS174"
-			(at 198.12 213.36 0)
+			(at 196.85 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6787,7 +6777,7 @@
 			)
 		)
 		(property "Description" "Hex D-type Flip-Flop, reset"
-			(at 196.85 194.31 0)
+			(at 195.58 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
