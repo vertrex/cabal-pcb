@@ -1556,9 +1556,165 @@
 			(embedded_fonts no)
 		)
 	)
+	(wire
+		(pts
+			(xy 252.73 105.41) (xy 262.89 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62df57e7-fff2-4826-ba51-63f7eac5a82d")
+	)
+	(wire
+		(pts
+			(xy 50.8 110.49) (xy 62.23 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d71515a-d163-4596-b43a-19b15b4700c6")
+	)
+	(wire
+		(pts
+			(xy 29.21 110.49) (xy 38.1 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf2c1bff-5ad2-4723-b66f-0173b7d32c9e")
+	)
+	(wire
+		(pts
+			(xy 252.73 102.87) (xy 262.89 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2c7e470-062c-4075-9029-b7559dd376ab")
+	)
+	(label "ligne du haut"
+		(at 250.19 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "598dc702-dc56-4e24-81fa-ec7c5bfc48d9")
+	)
+	(label "ligne du haut"
+		(at 24.13 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a3a5094-7f0a-4c0a-826a-4b17d5270841")
+	)
+	(global_label "OBUSACK"
+		(shape input)
+		(at 252.73 105.41 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "161f04b3-7274-4618-922b-c888dfec2c91")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 240.9757 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SPRITE_ON_2"
+		(shape input)
+		(at 62.23 110.49 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "51752229-98a4-4bed-b839-b476c724be42")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 77.4918 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "OBUSRQ"
+		(shape input)
+		(at 252.73 102.87 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7b0c6789-56bb-4c1c-b0c6-d69250da3ee7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 242.0038 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SPRITE_ON"
+		(shape input)
+		(at 29.21 110.49 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "85193e4f-8c84-45e8-be75-5d85abfde324")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 16.1253 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(symbol
 		(lib_id "arcade:Conn_02x25_Letter_Number")
-		(at 50.8 83.82 0)
+		(at 43.18 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1567,8 +1723,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ebee08f-0c6d-4934-96d5-51c70f9d2fa8")
-		(property "Reference" "V10"
-			(at 52.07 46.99 0)
+		(property "Reference" "U9"
+			(at 44.45 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1577,8 +1733,8 @@
 				)
 			)
 		)
-		(property "Value" "Conn_02x25_Letter_Number"
-			(at 52.07 49.53 0)
+		(property "Value" "J426"
+			(at 44.45 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1588,7 +1744,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 50.8 83.82 0)
+			(at 43.18 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1599,7 +1755,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 83.82 0)
+			(at 43.18 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1610,7 +1766,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x25, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 50.8 83.82 0)
+			(at 43.18 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1773,7 +1929,7 @@
 		(instances
 			(project "cabal"
 				(path "/41ec17d8-0465-46a3-a823-d16eb133ef44/ae8d0c35-1a9e-4db0-8c09-6088250690b2/8747d42c-dc5e-40de-879c-90e2ed024bd9"
-					(reference "V10")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -1781,7 +1937,7 @@
 	)
 	(symbol
 		(lib_id "arcade:Conn_02x25_Letter_Number")
-		(at 264.16 87.63 0)
+		(at 267.97 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1790,8 +1946,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a553fd46-be27-427a-a5be-7a186618392c")
-		(property "Reference" "V9"
-			(at 265.43 50.8 0)
+		(property "Reference" "A8"
+			(at 269.24 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1800,8 +1956,8 @@
 				)
 			)
 		)
-		(property "Value" "Conn_02x25_Letter_Number"
-			(at 265.43 53.34 0)
+		(property "Value" "J425"
+			(at 269.24 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1811,7 +1967,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 264.16 87.63 0)
+			(at 267.97 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1822,7 +1978,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 264.16 87.63 0)
+			(at 267.97 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1833,7 +1989,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x25, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 264.16 87.63 0)
+			(at 267.97 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1996,7 +2152,7 @@
 		(instances
 			(project "cabal"
 				(path "/41ec17d8-0465-46a3-a823-d16eb133ef44/ae8d0c35-1a9e-4db0-8c09-6088250690b2/8747d42c-dc5e-40de-879c-90e2ed024bd9"
-					(reference "V9")
+					(reference "A8")
 					(unit 1)
 				)
 			)

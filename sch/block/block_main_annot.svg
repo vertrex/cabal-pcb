@@ -129,15 +129,15 @@
        transform="translate(-71.473229,-27.795144)"><tspan
          x="1711.3868"
          y="744.51282"
-         id="tspan18"><tspan
+         id="tspan21"><tspan
            style="font-size:42.6667px;font-family:Sans;-inkscape-font-specification:'Sans, Normal'"
-           id="tspan12">TEXT RAM
+           id="tspan3">TEXT RAM
 </tspan></tspan><tspan
          x="1711.3868"
          y="837.84619"
-         id="tspan109"><tspan
+         id="tspan64"><tspan
            style="font-size:42.6667px;font-family:Sans;-inkscape-font-specification:'Sans, Normal'"
-           id="tspan89">2k*8*23</tspan></tspan></text>
+           id="tspan50">2k*8*23</tspan></tspan></text>
     <rect
        style="fill:#0000ff;fill-opacity:0.229748;stroke:#000000;stroke-width:1.95;stroke-opacity:1"
        id="rect8"
@@ -446,6 +446,27 @@
        height="86.35112"
        x="1056.257"
        y="1248.8376" />
+    <rect
+       style="fill:#00ffff;fill-opacity:0.229748;stroke:#000000;stroke-width:1.9303;stroke-opacity:1"
+       id="rect26-6"
+       width="160.83447"
+       height="86.453728"
+       x="1026.5358"
+       y="1983.5804" />
+    <rect
+       style="fill:#00ffff;fill-opacity:0.229748;stroke:#000000;stroke-width:1.9303;stroke-opacity:1"
+       id="rect26-6-7"
+       width="160.83447"
+       height="86.453728"
+       x="1239.4873"
+       y="1983.8627" />
+    <rect
+       style="fill:#00ffff;fill-opacity:0.229748;stroke:#000000;stroke-width:2.10917;stroke-opacity:1"
+       id="rect26-6-7-3"
+       width="192.42148"
+       height="86.274857"
+       x="1434.6937"
+       y="2107.3083" />
     <text
        xml:space="preserve"
        style="font-size:42.6667px;line-height:1.25;font-family:Sans;-inkscape-font-specification:'Sans, Normal';fill:#ffe680"
@@ -1289,11 +1310,11 @@
        transform="translate(27.795142,-7.9414695)"><tspan
          x="1878.1582"
          y="447.36571"
-         id="tspan110">latch char 
+         id="tspan70">latch char 
 </tspan><tspan
          x="1878.1582"
          y="497.36571"
-         id="tspan111">ram/col</tspan></text>
+         id="tspan74">ram/col</tspan></text>
     <text
        xml:space="preserve"
        id="text99-0"
@@ -1301,11 +1322,11 @@
        transform="translate(12.500372,-248.52672)"><tspan
          x="1878.1582"
          y="447.36571"
-         id="tspan112">latch bk 
+         id="tspan76">latch bk 
 </tspan><tspan
          x="1878.1582"
          y="497.36571"
-         id="tspan113">ram/col</tspan></text>
+         id="tspan85">ram/col</tspan></text>
     <rect
        style="fill:#00ffcc;fill-opacity:0.256337;stroke:#4d45c1;stroke-width:4.08447;stroke-dasharray:none;stroke-opacity:1"
        id="rect100"
@@ -1491,5 +1512,42 @@
          x="2352.6604"
          y="1433.8013"
          id="tspan108">OE ?</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:40.3645px;line-height:0;font-family:sans-serif;fill:#00ff00;stroke-width:1.00911"
+       x="1032.8438"
+       y="2043.5287"
+       id="text109"
+       transform="scale(1.0091127,0.99096959)"><tspan
+         sodipodi:role="line"
+         id="tspan109"
+         x="1032.8438"
+         y="2043.5287"
+         style="line-height:0.75;stroke-width:1.00911">bg</tspan><tspan
+         sodipodi:role="line"
+         x="1032.8438"
+         y="2073.802"
+         id="tspan110"
+         style="line-height:0.75;stroke-width:1.00911">bgack</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:40px;line-height:1.25;font-family:sans-serif;fill:#ff0000"
+       x="1258.723"
+       y="2031.0309"
+       id="text111"><tspan
+         sodipodi:role="line"
+         id="tspan111"
+         x="1258.723"
+         y="2031.0309">bgack</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:40px;line-height:1.25;font-family:sans-serif;fill:#ff0000"
+       x="1459.2245"
+       y="2170.4343"
+       id="text111-1"><tspan
+         sodipodi:role="line"
+         id="tspan111-2"
+         x="1459.2245"
+         y="2170.4343">AS/RW</tspan></text>
   </g>
 </svg>

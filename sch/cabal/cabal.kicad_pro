@@ -442,25 +442,13 @@
         "uuid": "782f9b2a-f256-417c-a157-a6f3fdbbb873"
       }
     ],
-    "used_designators": "U16,R1-4",
+    "used_designators": "#PWR8,C8,E7",
     "variants": []
   },
   "sheets": [
     [
       "41ec17d8-0465-46a3-a823-d16eb133ef44",
       "cpublk"
-    ],
-    [
-      "b2e1174a-e969-415c-aa7e-ce348be10b50",
-      "background"
-    ],
-    [
-      "782f9b2a-f256-417c-a157-a6f3fdbbb873",
-      "charold"
-    ],
-    [
-      "8747d42c-dc5e-40de-879c-90e2ed024bd9",
-      "sprite"
     ],
     [
       "89f00533-4f90-417d-a70b-5ef769029853",
@@ -475,6 +463,14 @@
       "char"
     ],
     [
+      "b2e1174a-e969-415c-aa7e-ce348be10b50",
+      "background"
+    ],
+    [
+      "8747d42c-dc5e-40de-879c-90e2ed024bd9",
+      "sprite"
+    ],
+    [
       "efd1364d-a1cb-4e51-bb20-adb9cd1318bf",
       "clut"
     ],
@@ -485,6 +481,10 @@
     [
       "98900eed-4759-4434-8661-961304b636fe",
       "bkold"
+    ],
+    [
+      "782f9b2a-f256-417c-a157-a6f3fdbbb873",
+      "charold"
     ]
   ],
   "text_variables": {},
