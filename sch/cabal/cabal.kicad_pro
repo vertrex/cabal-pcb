@@ -442,7 +442,7 @@
         "uuid": "782f9b2a-f256-417c-a157-a6f3fdbbb873"
       }
     ],
-    "used_designators": "#PWR8,C8,E7",
+    "used_designators": "E7,C11",
     "variants": []
   },
   "sheets": [
