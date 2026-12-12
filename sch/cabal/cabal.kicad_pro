@@ -442,7 +442,7 @@
         "uuid": "782f9b2a-f256-417c-a157-a6f3fdbbb873"
       }
     ],
-    "used_designators": "E7,C11",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
@@ -451,8 +451,8 @@
       "cpublk"
     ],
     [
-      "89f00533-4f90-417d-a70b-5ef769029853",
-      "sound"
+      "53c85a7b-dc5b-4716-9057-f18d8d938b36",
+      "ROMRAM"
     ],
     [
       "ae8d0c35-1a9e-4db0-8c09-6088250690b2",
@@ -473,6 +473,10 @@
     [
       "efd1364d-a1cb-4e51-bb20-adb9cd1318bf",
       "clut"
+    ],
+    [
+      "89f00533-4f90-417d-a70b-5ef769029853",
+      "sound"
     ],
     [
       "ed777d56-5118-4d49-8aa1-c69f99abf5a1",
